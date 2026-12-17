@@ -25,6 +25,7 @@ If you find anything missing from this page, please edit this `README.md` file t
 - [ICL-NUIM dataset](#handa2014benchmark)
 - [Driving in the Matrix](#drivingthematrix)
 - [Playing for Benchmarks](http://playing-for-benchmarks.org/overview/)
+- [AssetLab multi-domain EO and LWIR samples](https://huggingface.co/datasets/Airbility-AssetLab/multidomain-eo-lwir-samples), 28 synthetic visible and thermal image pairs with bounding boxes across aerial, maritime, and ground scenes (CC BY-NC 4.0).
 
 <div id="models"></div>
 
